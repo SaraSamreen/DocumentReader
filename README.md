@@ -4,6 +4,18 @@
 
 DocumentReader brings document browsing, scanning, and recognition together in a SwiftUI app. Choose a folder, find files quickly, preview common formats, and turn physical pages or recognized text into PDFs—all from one place.
 
+## A look at the app
+
+The iOS app was inspired by an existing Android version. The images below come from the Android app and are provided as a visual reference; the iOS interface may differ. The showcase is an AI-enhanced illustration based on the original screenshots.
+
+![Illustrative Android app showcase showing the home screen and menu](docs/screenshots/android-showcase.png)
+
+<details>
+<summary>View the original Android screenshots</summary>
+<br>
+<img src="docs/screenshots/android-home.jpg" alt="Android app home screen with document categories" width="300"> <img src="docs/screenshots/android-menu.jpg" alt="Android app navigation menu" width="300">
+</details>
+
 ## Features
 
 - **Browse and search:** Explore documents in a selected folder, search by name, and filter by category.
