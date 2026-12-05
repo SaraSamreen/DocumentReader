@@ -1,0 +1,88 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "" : {
+
+    },
+    "%.1f KB" : {
+
+    },
+    "%@ selected" : {
+
+    },
+    "%lld" : {
+
+    },
+    "%lld file%@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld file%2$@"
+          }
+        }
+      }
+    },
+    "•" : {
+
+    },
+    "All your documents in one place" : {
+
+    },
+    "Choose Your Language" : {
+
+    },
+    "Continue" : {
+
+    },
+    "Document Reader" : {
+
+    },
+    "Document Reader needs permission to access all your files so it can find and display your PDF, Word, Excel, PowerPoint, and text documents." : {
+
+    },
+    "File Types" : {
+
+    },
+    "Get Started" : {
+
+    },
+    "Grant Permission" : {
+
+    },
+    "HOW TO ENABLE" : {
+
+    },
+    "Next" : {
+
+    },
+    "Not Now" : {
+
+    },
+    "Permission Granted!" : {
+
+    },
+    "Search documents..." : {
+
+    },
+    "See All" : {
+
+    },
+    "Select your preferred language to continue." : {
+
+    },
+    "Skip" : {
+
+    },
+    "Storage Permission Required" : {
+
+    },
+    "Version 1.0.0" : {
+
+    },
+    "You can now access all your documents." : {
+
+    }
+  },
+  "version" : "1.2"
+}

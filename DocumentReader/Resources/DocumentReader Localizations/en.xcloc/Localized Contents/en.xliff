@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.2" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 http://docs.oasis-open.org/xliff/v1.2/os/xliff-core-1.2-strict.xsd">
+  <file original="DocumentReader/Resources/InfoPlist.xcstrings" source-language="en" target-language="en" datatype="plaintext">
+    <header>
+      <tool tool-id="com.apple.dt.xcode" tool-name="Xcode" tool-version="26.4.1" build-num="17E202"/>
+    </header>
+    <body>
+      <trans-unit id="CFBundleName" xml:space="preserve">
+        <source>DocumentReader</source>
+        <target state="new">DocumentReader</target>
+        <note>Bundle name</note>
+      </trans-unit>
+    </body>
+  </file>
+  <file original="DocumentReader/Resources/Localizable.xcstrings" source-language="en" target-language="en" datatype="plaintext">
+    <header>
+      <tool tool-id="com.apple.dt.xcode" tool-name="Xcode" tool-version="26.4.1" build-num="17E202"/>
+    </header>
+    <body>
+      <trans-unit id="" xml:space="preserve">
+        <source/>
+        <target state="new"/>
+        <note/>
+      </trans-unit>
+      <trans-unit id="%.1f KB" xml:space="preserve">
+        <source>%.1f KB</source>
+        <target state="new">%.1f KB</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="%@ selected" xml:space="preserve">
+        <source>%@ selected</source>
+        <target state="new">%@ selected</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="%lld" xml:space="preserve">
+        <source>%lld</source>
+        <target state="new">%lld</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="%lld file%@" xml:space="preserve">
+        <source>%1$lld file%2$@</source>
+        <target state="new">%1$lld file%2$@</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="All your documents in one place" xml:space="preserve">
+        <source>All your documents in one place</source>
+        <target state="new">All your documents in one place</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Choose Your Language" xml:space="preserve">
+        <source>Choose Your Language</source>
+        <target state="new">Choose Your Language</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Continue" xml:space="preserve">
+        <source>Continue</source>
+        <target state="new">Continue</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Document Reader" xml:space="preserve">
+        <source>Document Reader</source>
+        <target state="new">Document Reader</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Document Reader needs permission to access all your files so it can find and display your PDF, Word, Excel, PowerPoint, and text documents." xml:space="preserve">
+        <source>Document Reader needs permission to access all your files so it can find and display your PDF, Word, Excel, PowerPoint, and text documents.</source>
+        <target state="new">Document Reader needs permission to access all your files so it can find and display your PDF, Word, Excel, PowerPoint, and text documents.</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="File Types" xml:space="preserve">
+        <source>File Types</source>
+        <target state="new">File Types</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Get Started" xml:space="preserve">
+        <source>Get Started</source>
+        <target state="new">Get Started</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Grant Permission" xml:space="preserve">
+        <source>Grant Permission</source>
+        <target state="new">Grant Permission</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="HOW TO ENABLE" xml:space="preserve">
+        <source>HOW TO ENABLE</source>
+        <target state="new">HOW TO ENABLE</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Next" xml:space="preserve">
+        <source>Next</source>
+        <target state="new">Next</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Not Now" xml:space="preserve">
+        <source>Not Now</source>
+        <target state="new">Not Now</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Permission Granted!" xml:space="preserve">
+        <source>Permission Granted!</source>
+        <target state="new">Permission Granted!</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Search documents..." xml:space="preserve">
+        <source>Search documents...</source>
+        <target state="new">Search documents...</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="See All" xml:space="preserve">
+        <source>See All</source>
+        <target state="new">See All</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Select your preferred language to continue." xml:space="preserve">
+        <source>Select your preferred language to continue.</source>
+        <target state="new">Select your preferred language to continue.</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Skip" xml:space="preserve">
+        <source>Skip</source>
+        <target state="new">Skip</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Storage Permission Required" xml:space="preserve">
+        <source>Storage Permission Required</source>
+        <target state="new">Storage Permission Required</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Version 1.0.0" xml:space="preserve">
+        <source>Version 1.0.0</source>
+        <target state="new">Version 1.0.0</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="You can now access all your documents." xml:space="preserve">
+        <source>You can now access all your documents.</source>
+        <target state="new">You can now access all your documents.</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="•" xml:space="preserve">
+        <source>•</source>
+        <target state="new">•</target>
+        <note/>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

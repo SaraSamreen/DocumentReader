@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.2" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 http://docs.oasis-open.org/xliff/v1.2/os/xliff-core-1.2-strict.xsd">
+  <file original="DocumentReader/Resources/InfoPlist.xcstrings" source-language="en" target-language="de" datatype="plaintext">
+    <header>
+      <tool tool-id="com.apple.dt.xcode" tool-name="Xcode" tool-version="26.4.1" build-num="17E202"/>
+    </header>
+    <body>
+      <trans-unit id="CFBundleName" xml:space="preserve">
+        <source>DocumentReader</source>
+        <note>Bundle name</note>
+      </trans-unit>
+    </body>
+  </file>
+  <file original="DocumentReader/Resources/Localizable.xcstrings" source-language="en" target-language="de" datatype="plaintext">
+    <header>
+      <tool tool-id="com.apple.dt.xcode" tool-name="Xcode" tool-version="26.4.1" build-num="17E202"/>
+    </header>
+    <body>
+      <trans-unit id="" xml:space="preserve">
+        <source/>
+        <note/>
+      </trans-unit>
+      <trans-unit id="%.1f KB" xml:space="preserve">
+        <source>%.1f KB</source>
+        <note/>
+      </trans-unit>
+      <trans-unit id="%@ selected" xml:space="preserve">
+        <source>%@ selected</source>
+        <note/>
+      </trans-unit>
+      <trans-unit id="%lld" xml:space="preserve">
+        <source>%lld</source>
+        <note/>
+      </trans-unit>
+      <trans-unit id="%lld file%@" xml:space="preserve">
+        <source>%1$lld file%2$@</source>
+        <note/>
+      </trans-unit>
+      <trans-unit id="All your documents in one place" xml:space="preserve">
+        <source>All your documents in one place</source>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Choose Your Language" xml:space="preserve">
+        <source>Choose Your Language</source>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Continue" xml:space="preserve">
+        <source>Continue</source>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Document Reader" xml:space="preserve">
+        <source>Document Reader</source>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Document Reader needs permission to access all your files so it can find and display your PDF, Word, Excel, PowerPoint, and text documents." xml:space="preserve">
+        <source>Document Reader needs permission to access all your files so it can find and display your PDF, Word, Excel, PowerPoint, and text documents.</source>
+        <note/>
+      </trans-unit>
+      <trans-unit id="File Types" xml:space="preserve">
+        <source>File Types</source>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Get Started" xml:space="preserve">
+        <source>Get Started</source>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Grant Permission" xml:space="preserve">
+        <source>Grant Permission</source>
+        <note/>
+      </trans-unit>
+      <trans-unit id="HOW TO ENABLE" xml:space="preserve">
+        <source>HOW TO ENABLE</source>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Next" xml:space="preserve">
+        <source>Next</source>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Not Now" xml:space="preserve">
+        <source>Not Now</source>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Permission Granted!" xml:space="preserve">
+        <source>Permission Granted!</source>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Search documents..." xml:space="preserve">
+        <source>Search documents...</source>
+        <note/>
+      </trans-unit>
+      <trans-unit id="See All" xml:space="preserve">
+        <source>See All</source>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Select your preferred language to continue." xml:space="preserve">
+        <source>Select your preferred language to continue.</source>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Skip" xml:space="preserve">
+        <source>Skip</source>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Storage Permission Required" xml:space="preserve">
+        <source>Storage Permission Required</source>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Version 1.0.0" xml:space="preserve">
+        <source>Version 1.0.0</source>
+        <note/>
+      </trans-unit>
+      <trans-unit id="You can now access all your documents." xml:space="preserve">
+        <source>You can now access all your documents.</source>
+        <note/>
+      </trans-unit>
+      <trans-unit id="•" xml:space="preserve">
+        <source>•</source>
+        <note/>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
