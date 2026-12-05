@@ -8,7 +8,13 @@ DocumentReader brings document browsing, scanning, and recognition together in a
 
 **Design mockup**
 
-![Illustrative app design showing the document browser and menu](docs/screenshots/app-showcase.png)
+![Design mockup with launch, home, documents and menu screens](docs/screenshots/app-showcase.png)
+
+<details>
+<summary>View original reference images</summary>
+<br>
+<img src="docs/screenshots/home.jpg" alt="Home reference image" width="210"> <img src="docs/screenshots/documents.jpg" alt="Documents reference image" width="210"> <img src="docs/screenshots/menu.jpg" alt="Menu reference image" width="210"> <img src="docs/screenshots/launch.jpg" alt="Launch reference image" width="210">
+</details>
 
 ## Features
 
