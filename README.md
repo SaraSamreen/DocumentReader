@@ -6,7 +6,7 @@ DocumentReader brings document browsing, scanning, and recognition together in a
 
 ## A look at the app
 
-An illustrative preview of the app's document browser and menu. The final iOS interface may differ.
+**Design mockup**
 
 ![Illustrative app design showing the document browser and menu](docs/screenshots/app-showcase.png)
 
